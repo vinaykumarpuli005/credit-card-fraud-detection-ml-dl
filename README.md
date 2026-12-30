@@ -1,5 +1,12 @@
 # Credit Card Fraud Detection Using Machine Learning and Deep Learning
 
+[![Python](https://img.shields.io/badge/python-3.x-4C6F1C?style=for-the-badge&logo=python&logoColor=white)](#)
+[![Scikit-learn](https://img.shields.io/badge/scikit--learn-FF7B28?style=for-the-badge&logo=scikit--learn&logoColor=white)](#)
+[![TensorFlow](https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+> **Result:** 95%+ fraud detection accuracy with 0.978 ROC-AUC (Neural Network) and 0.841 F1-Score (Random Forest) on a severely imbalanced dataset.
+
 ## Project Overview
 This project detects fraudulent credit card transactions using Machine Learning and Deep Learning models. The dataset is highly imbalanced, so the project focuses on identifying fraud transactions using Recall, F1-Score, ROC-AUC, and confusion matrix analysis instead of only accuracy.
 
